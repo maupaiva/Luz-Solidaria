@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_PONTOREC_RECURSO" directorySegmentName="seg_0" id="7A7AC789-4A66-B549-A5EA-039B679ED58B">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>22EC6574-4772-3CFB-64DC-78EA271875CA</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<sourcePk>8F749288-B1BF-60A5-A2B1-AC5885BC99A8</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>32363BA2-4E40-037E-0B20-34F7E91A3A80</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>150512E8-F8EC-5FE7-5AE6-BD019BA59FC1</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

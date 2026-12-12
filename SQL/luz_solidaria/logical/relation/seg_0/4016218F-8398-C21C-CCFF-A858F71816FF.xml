@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_CONEXAO_PONTO_RECURSO" directorySegmentName="seg_0" id="4016218F-8398-C21C-CCFF-A858F71816FF">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>9E5307BB-9E4C-E00D-107A-6B287E6B36F8</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<sourcePk>C77E1710-680F-B155-271F-BCF8A8A82F91</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>150512E8-F8EC-5FE7-5AE6-BD019BA59FC1</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>167CEEC1-1BBA-72DD-AB7A-A72932F550FD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

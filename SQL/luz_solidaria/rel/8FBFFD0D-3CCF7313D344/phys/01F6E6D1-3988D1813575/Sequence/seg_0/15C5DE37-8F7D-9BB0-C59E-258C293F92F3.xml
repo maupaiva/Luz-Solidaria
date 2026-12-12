@@ -1,0 +1,10 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<SequenceOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.SequenceOraclev10g" name="SEQ_TB_PREVISAO_RISCO_IA" directorySegmentName="seg_0" id="15C5DE37-8F7D-9BB0-C59E-258C293F92F3">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<incrementBy>1</incrementBy>
+<noCache>YES</noCache>
+<startWith>1</startWith>
+</SequenceOraclev10g>

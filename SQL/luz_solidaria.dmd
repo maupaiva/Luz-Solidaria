@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="luz_solidaria" id="F375CB4A-7EE9-A7E4-2407-BAD47C84714F" version="3.5">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:27 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>F375CB4A-7EE9-A7E4-2407-BAD47C84714F</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="E58F4BCF-39C9-019A-92B2-E1EB5B5724D0">
+<designStoragePath>C:\luz_solidaria1</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

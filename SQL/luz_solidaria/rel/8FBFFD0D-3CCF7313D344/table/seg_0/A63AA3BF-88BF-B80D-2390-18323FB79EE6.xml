@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A63AA3BF-88BF-B80D-2390-18323FB79EE6" name="TB_PONTO_RECURSO">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[Entidade associativa que resolve o relacionamento N:M entre pontos de apoio e recursos.]]></commentInRDBMS>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_ponto" id="69ECC828-389E-DE57-B647-2DB1E11D19EE">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>20768DE3-DA12-20BF-7E55-5D74373AD62A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0C33C42F-9FAE-06D9-3593-FA5EA6155AE3" referredColumn="49E2C5C1-6BEF-DDFC-DA24-61CB79FA1B41"/>
+</associations>
+</Column>
+<Column name="id_recurso" id="1834582D-49C0-1889-7D70-315DDC017D23">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>20768DE3-DA12-20BF-7E55-5D74373AD62A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="22EC6574-4772-3CFB-64DC-78EA271875CA" referredColumn="27211C1A-ADBD-BC5C-49A1-8769A25BFEB0"/>
+</associations>
+</Column>
+<Column name="vagas_disponiveis" id="30D2C0A7-9172-9BF6-5DD7-4FB93DEECEAA">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>FD3D1CA5-2F3D-F9E5-5027-2FC91D4F4E51</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="observacao_especifica" id="8B5F81DE-DF18-A139-F580-D47CC9F42451">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>91618AA4-3F5E-9204-658F-DA16D51F8893</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5BC86B65-B3D4-B1DF-AFFC-95A84A4E6913" name="PK_PONTO_RECURSO">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="69ECC828-389E-DE57-B647-2DB1E11D19EE"/>
+<colUsage columnID="1834582D-49C0-1889-7D70-315DDC017D23"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7765E705-A54D-0A07-4BDF-579C38C4B722" name="FK_PONTOREC_PONTO">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="69ECC828-389E-DE57-B647-2DB1E11D19EE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3EA25216-AF78-4EB2-9E3D-6F5AB9D9A880" name="FK_PONTOREC_RECURSO">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1834582D-49C0-1889-7D70-315DDC017D23"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_PONTOREC_VAGAS" directorySegmentName="seg_0" id="23840D8F-B418-4973-74C7-42D5CAB6FAC2">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<rule><![CDATA[vagas_disponiveis >= 0]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

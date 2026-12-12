@@ -1,0 +1,197 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="171EB3C7-8A7D-2BA0-D79B-8A1A73527510" name="TB_CONEXAO_APOIO">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[Registro transacional das ajudas prestadas; alimenta os Indicadores de Impacto (ODS 9 e 11).]]></commentInRDBMS>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_conexao" id="A76CFFC8-EFB2-FEFD-68AC-763A19902717">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>20768DE3-DA12-20BF-7E55-5D74373AD62A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>SEQ_TB_CONEXAO_APOIO</autoIncrementSequenceName>
+<autoIncrementTriggerName>TRG_TB_CONEXAO_APOIO_BI</autoIncrementTriggerName>
+</Column>
+<Column name="id_usuario_solicitante" id="6061A586-CDED-923B-62B5-A4C8C19DDB5A">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>20768DE3-DA12-20BF-7E55-5D74373AD62A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CE1A5BEE-96E3-38E5-DC62-3B79554E9F0D" referredColumn="F4299066-EC5D-0637-3DE1-1D2AFCFE421C"/>
+</associations>
+</Column>
+<Column name="id_ponto" id="337777DD-22BB-A1E0-7FA9-2CFEE8591F2D">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>20768DE3-DA12-20BF-7E55-5D74373AD62A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9E5307BB-9E4C-E00D-107A-6B287E6B36F8" referredColumn="69ECC828-389E-DE57-B647-2DB1E11D19EE"/>
+</associations>
+</Column>
+<Column name="id_recurso" id="8DE5D6C1-90FA-5255-913A-1E30203B178A">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>20768DE3-DA12-20BF-7E55-5D74373AD62A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9E5307BB-9E4C-E00D-107A-6B287E6B36F8" referredColumn="1834582D-49C0-1889-7D70-315DDC017D23"/>
+</associations>
+</Column>
+<Column name="data_hora_busca_iniciada" id="6B3DB0FF-78A5-5976-9007-1AB98CABFBAC">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="medicamento_salvo" id="3ACA4079-E6D2-1EA4-AF44-84F349709908">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>B4AE2866-1C34-2148-D596-CE136D8F3913</domain>
+<defaultValue>&apos;N&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="status_conexao" id="19D56E17-40B6-E83B-27A8-E880BB89A589">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>F92D120F-AE40-4B29-EFA3-A45509444051</domain>
+<defaultValue>&apos;SOLICITADO&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_hora_checkin" id="FE7C6BF9-0871-816F-D359-AEB36C40E962">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_hora_checkout" id="7E2722DB-1F6D-9478-118E-EA2C9D99221D">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6375B4A2-38E7-572C-1D58-06C63FF96113" name="PK_CONEXAO_APOIO">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A76CFFC8-EFB2-FEFD-68AC-763A19902717"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A9279418-D3DE-E79A-C490-EFC520CE2D97" name="IDX_CONEXAO_STATUS_MED">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="19D56E17-40B6-E83B-27A8-E880BB89A589"/>
+<colUsage columnID="3ACA4079-E6D2-1EA4-AF44-84F349709908"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1B805C99-B473-4588-D724-A1E9783BA2CE" name="FK_CONEXAO_USUARIO_SOLIC">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6061A586-CDED-923B-62B5-A4C8C19DDB5A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="89F90B1F-193C-3FFF-092A-F6D73C2C1788" name="FK_CONEXAO_PONTO_RECURSO">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="337777DD-22BB-A1E0-7FA9-2CFEE8591F2D"/>
+<colUsage columnID="8DE5D6C1-90FA-5255-913A-1E30203B178A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_CONEXAO_MED_SALVO" directorySegmentName="seg_0" id="78934935-FCA2-DD07-D076-8C018EEF1B5F">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<rule><![CDATA[medicamento_salvo IN ('S', 'N')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_CONEXAO_STATUS" directorySegmentName="seg_0" id="CED09A88-B58B-99E1-A729-1CD2ED56DA6D">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<rule><![CDATA[status_conexao IN ('SOLICITADO', 'EM_ATENDIMENTO', 'CONCLUIDO', 'CANCELADO')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="CK_CONEXAO_DATAS" directorySegmentName="seg_0" id="79E5CD7B-E67E-02E2-2517-E8EB8C1D6252">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<rule><![CDATA[data_hora_checkout IS NULL OR data_hora_checkout >= data_hora_checkin]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

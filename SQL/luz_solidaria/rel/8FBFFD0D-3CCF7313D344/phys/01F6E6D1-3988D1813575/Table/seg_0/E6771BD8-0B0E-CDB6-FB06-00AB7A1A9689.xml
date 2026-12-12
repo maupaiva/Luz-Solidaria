@@ -1,0 +1,57 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="TB_BAIRRO" directorySegmentName="seg_0" id="E6771BD8-0B0E-CDB6-FB06-00AB7A1A9689">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="qtd_arvores_cadastradas" id="03806800-4BF0-219C-56C5-574263AB0826">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="zona_cidade" id="798B647E-0828-7F56-4BD0-C86C0A11840F">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_bairro" id="D9F55921-8D38-9A7B-AC8C-F4910BAEFD43">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<autoIncrementDDL>TRIGGER</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="nome_bairro" id="E31FBE10-215A-650D-E967-0D512994D1EF">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_BAIRRO" id="7E913230-014E-5E98-E0A4-A016F9951251">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="CK_BAIRRO_ZONA" id="79FF49B7-C62D-B88F-672A-8D64647B2D76">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<nameChanged>true</nameChanged>
+</TableCheckConstraint>
+</tableCheckConstraints>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="UK_BAIRRO_NOME" id="A8AB9D7D-F6F8-4B7D-C886-E4F3207596BD">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

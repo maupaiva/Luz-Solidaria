@@ -1,0 +1,158 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="167CEEC1-1BBA-72DD-AB7A-A72932F550FD" name="TB CONEXAO APOIO">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[Registro transacional das ajudas prestadas; alimenta os Indicadores de Impacto (ODS 9 e 11).]]></commentInRDBMS>
+<generatorID>171EB3C7-8A7D-2BA0-D79B-8A1A73527510</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id conexao" id="98074955-526D-FB1C-A196-0958867A1574">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>A76CFFC8-EFB2-FEFD-68AC-763A19902717</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id usuario solicitante" id="B55E879C-FFF2-B339-13F5-B1716D688DFC">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>7B288FD5-C34E-491B-7D7C-5BBD956AA601</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<referedAttribute>5EC5F933-D09D-2834-5413-7BCA19B73B7F</referedAttribute>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id ponto" id="B30F5D5D-5808-3FBF-64E5-39DAF5892594">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>4016218F-8398-C21C-CCFF-A858F71816FF</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<referedAttribute>151E519C-F448-8210-62F6-2AC0CF412F59</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id recurso" id="6B010763-8A60-0421-4689-7976EB0267FE">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>4016218F-8398-C21C-CCFF-A858F71816FF</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<referedAttribute>ED35F246-2F62-BE73-FB4A-EC2A7902FA4C</referedAttribute>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="data hora busca iniciada" id="2A60FDDF-EA6E-BA5D-5255-FC3A1F266AA7">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>6B3DB0FF-78A5-5976-9007-1AB98CABFBAC</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="medicamento salvo" id="B55CF31C-22C1-FD4A-769D-67F4C35858D0">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>3ACA4079-E6D2-1EA4-AF44-84F349709908</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<defaultValue>&apos;N&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="status conexao" id="884FE509-EC6D-B095-C12F-A946DF2432B2">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>19D56E17-40B6-E83B-27A8-E880BB89A589</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<defaultValue>&apos;SOLICITADO&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="data hora checkin" id="D6579D2D-A6C9-24C1-E01A-697A8E2FAEC2">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>FE7C6BF9-0871-816F-D359-AEB36C40E962</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="data hora checkout" id="DB723BB5-8C9E-6AB6-85BE-956ECC7ECCF4">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>7E2722DB-1F6D-9478-118E-EA2C9D99221D</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E85A1D11-F17C-51DC-6A9F-929F9113BE1D" name="PK CONEXAO APOIO">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>6375B4A2-38E7-572C-1D58-06C63FF96113</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>98074955-526D-FB1C-A196-0958867A1574</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

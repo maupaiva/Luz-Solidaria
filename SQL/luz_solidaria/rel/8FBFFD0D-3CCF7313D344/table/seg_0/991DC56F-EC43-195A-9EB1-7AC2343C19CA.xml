@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="991DC56F-EC43-195A-9EB1-7AC2343C19CA" name="TB_RECURSO_OFERTADO">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[Catálogo normalizado de recursos ofertados (Tomadas, Refrigeração, Wi-Fi, Espaço Trabalho).]]></commentInRDBMS>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_recurso" id="27211C1A-ADBD-BC5C-49A1-8769A25BFEB0">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>20768DE3-DA12-20BF-7E55-5D74373AD62A</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementSequenceName>SEQ_TB_RECURSO_OFERTADO</autoIncrementSequenceName>
+<autoIncrementTriggerName>TRG_TB_RECURSO_OFERTADO_BI</autoIncrementTriggerName>
+</Column>
+<Column name="nome_recurso" id="63E66EF0-C0A4-C595-E3F5-9E63A1A249F3">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>1CD4F920-BCE1-ED03-61BA-5E3CA0E5F639</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="icone_identificador" id="6FD8A8C9-7CF2-E06E-8CEE-631F64490698">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>BFE33E53-3D84-B8A8-9572-A9C8BDC6189B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descricao" id="E73664D4-D4C8-6F91-A1FC-4761388CFEE9">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>0B209C7B-F83E-7E97-C084-AF5E62497045</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7AA7D717-F2B4-7AE4-C4A1-9B8F24FFEDE0" name="PK_RECURSO_OFERTADO">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="27211C1A-ADBD-BC5C-49A1-8769A25BFEB0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="348C765E-26CE-9FCB-EB67-B56E778ED807" name="UK_RECURSO_NOME">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="63E66EF0-C0A4-C595-E3F5-9E63A1A249F3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

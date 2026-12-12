@@ -1,0 +1,182 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7EA00D41-1F11-6FDF-AF91-8D05CB123DC6" name="TB PONTO APOIO">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[Locais físicos com energia disponível para suporte comunitário durante apagões.]]></commentInRDBMS>
+<generatorID>46243A77-F29A-1741-40E5-5676083E6E79</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id ponto" id="9E46C403-35E8-AF05-4210-30966C198BB3">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>49E2C5C1-6BEF-DDFC-DA24-61CB79FA1B41</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id usuario anfitriao" id="A0305121-6F09-129B-78A8-F755F0242603">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>46790F97-EF9F-7A10-6E86-6ADA027B5E4E</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<referedAttribute>5EC5F933-D09D-2834-5413-7BCA19B73B7F</referedAttribute>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id bairro" id="C2FE20F0-6911-7CCA-7B6B-88DA5DE96A9E">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>E744A530-C5A9-C611-81BC-75BD6A3FB8A5</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<referedAttribute>0FB99A62-22B5-44A4-F1CB-C52D206EA6B8</referedAttribute>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nome local" id="F69B054D-0FFD-77DA-7E84-11A566F98E70">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>0D4F0A60-6E5B-14DC-F28F-9F2C29279E17</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="endereco completo" id="1FECB7B2-C001-888A-3AA1-D7E5AE98432C">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>0D172399-820D-1CB3-C166-1945B404990B</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="latitude" id="1F019295-03F0-7AFE-F076-7780E2B19184">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>81D247A8-61AB-914A-D4D1-ED61417E89A8</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="longitude" id="E8EA8730-45B9-5D75-6B5A-F1F32A28858C">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>12592233-F9E3-0149-5D18-2CA44583CC82</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fonte energia" id="B696FA19-B124-DD70-60F1-C4CD9DD6A414">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>9BE127B9-48AF-A294-BDE4-436F98C5ECF4</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="status operacional" id="C43CB338-3849-E0C2-A4BC-3E334DF1B947">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>88E21E8C-7AC3-1B9A-EB30-237CCA4C84FB</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<defaultValue>&apos;ATIVO&apos;</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="capacidade maxima pessoas" id="0BDE1372-FB47-D274-B2E3-16556CFED1AB">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>D8684FEE-E05A-08AE-A6D5-FFB3C0735ABC</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="horario funcionamento" id="223279AF-50E8-64E9-3678-046DF9D2FBA4">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>AA5AA715-0A06-246D-F40B-FF0A378DD3D1</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="18E8E939-465B-5864-B6E5-17DABF25B6C3" name="PK PONTO APOIO">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>CF963AB1-A2E6-2EC4-6B79-D41D59AC23B6</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>9E46C403-35E8-AF05-4210-30966C198BB3</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

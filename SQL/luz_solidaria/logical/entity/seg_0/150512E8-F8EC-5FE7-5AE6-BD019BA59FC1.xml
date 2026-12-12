@@ -1,0 +1,90 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="150512E8-F8EC-5FE7-5AE6-BD019BA59FC1" name="TB PONTO RECURSO">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[Entidade associativa que resolve o relacionamento N:M entre pontos de apoio e recursos.]]></commentInRDBMS>
+<generatorID>A63AA3BF-88BF-B80D-2390-18323FB79EE6</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id ponto" id="151E519C-F448-8210-62F6-2AC0CF412F59">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>BE1995CE-D69A-602C-194D-382A06F164C8</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<referedAttribute>9E46C403-35E8-AF05-4210-30966C198BB3</referedAttribute>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id recurso" id="ED35F246-2F62-BE73-FB4A-EC2A7902FA4C">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>7A7AC789-4A66-B549-A5EA-039B679ED58B</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<referedAttribute>64319080-1FD1-C2BE-0EA2-D0A89B6A4FD7</referedAttribute>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="vagas disponiveis" id="2C020703-64BD-3C68-BCC7-E56FC9EB49AF">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>30D2C0A7-9172-9BF6-5DD7-4FB93DEECEAA</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="observacao especifica" id="F670D2B5-9759-31A9-CDA9-912B822AA69D">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>8B5F81DE-DF18-A139-F580-D47CC9F42451</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C77E1710-680F-B155-271F-BCF8A8A82F91" name="PK PONTO RECURSO">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>5BC86B65-B3D4-B1DF-AFFC-95A84A4E6913</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>151E519C-F448-8210-62F6-2AC0CF412F59</attributeRef>
+<attributeRef>ED35F246-2F62-BE73-FB4A-EC2A7902FA4C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

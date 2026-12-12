@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_PONTO_USUARIO_ANFITRIAO" directorySegmentName="seg_0" id="46790F97-EF9F-7A10-6E86-6ADA027B5E4E">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>61E385C7-60B8-4873-5B1F-F17CF01E34EE</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<sourcePk>B5769B08-C5EA-509F-C752-5BB38A52362F</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>06938D19-C4E3-AA73-F4B3-40960478C367</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>7EA00D41-1F11-6FDF-AF91-8D05CB123DC6</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

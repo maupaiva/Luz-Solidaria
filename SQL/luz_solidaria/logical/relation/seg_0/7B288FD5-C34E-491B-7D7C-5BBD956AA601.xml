@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_CONEXAO_USUARIO_SOLIC" directorySegmentName="seg_0" id="7B288FD5-C34E-491B-7D7C-5BBD956AA601">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>CE1A5BEE-96E3-38E5-DC62-3B79554E9F0D</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<sourcePk>B5769B08-C5EA-509F-C752-5BB38A52362F</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>06938D19-C4E3-AA73-F4B3-40960478C367</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>167CEEC1-1BBA-72DD-AB7A-A72932F550FD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

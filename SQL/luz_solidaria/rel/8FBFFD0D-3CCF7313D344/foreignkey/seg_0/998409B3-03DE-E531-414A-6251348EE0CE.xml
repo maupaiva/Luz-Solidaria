@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="998409B3-03DE-E531-414A-6251348EE0CE" containerWithKeyObject="46243A77-F29A-1741-40E5-5676083E6E79" localFKIndex="B09FF4F9-A7C6-CFDA-6975-FF69690D9214" name="FK_PONTO_BAIRRO">
+<sourceDDLFile>luz_solidaria1.sql</sourceDDLFile>
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:34 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<referredTableLongName>TB_BAIRRO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E6771BD8-0B0E-CDB6-FB06-00AB7A1A9689</referredTableID>
+<keyObject>7E913230-014E-5E98-E0A4-A016F9951251</keyObject>
+<referredKeyID>7E913230-014E-5E98-E0A4-A016F9951251</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_bairro</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

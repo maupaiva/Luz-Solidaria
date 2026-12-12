@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_HISTINC_BAIRRO" directorySegmentName="seg_0" id="9A907EB3-41FA-EB24-B050-E46E3805A605">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>8024B1F4-3A3B-2F53-ACDC-E81446F3B82F</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<sourcePk>09AA9A2C-815A-CEEE-E4A3-C33809D593E5</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A7BCCDFE-52BD-E23C-B9BC-E1CD33498D46</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>9B465CC1-2787-060F-7BAA-D1C09856E01A</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

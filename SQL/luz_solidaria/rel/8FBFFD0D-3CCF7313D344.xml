@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" mainViewID="0869FA32-8D83-D885-CC15-5FCF3E73867A">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:55:27 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>01F6E6D1-21D0-CFBD-ABDD-3988D1813575</selectedRDBMSSite>
+<importDDLFileStamps>
+<importDDLFileStamp class="oracle.dbtools.crest.imports.DDLFileStamp">
+<fileName>luz_solidaria1.sql</fileName>
+<pathName>C:\Users\T-Gamer\Downloads</pathName>
+<dbType>17</dbType>
+</importDDLFileStamp>
+</importDDLFileStamps>
+</relationalModel>

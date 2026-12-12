@@ -1,0 +1,214 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<DomainFile class="oracle.dbtools.crest.model.design.DomainFileWrapper" fileName="luz_solidaria1_Domains">
+<domains>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_255" id="0B209C7B-F83E-7E97-C084-AF5E62497045">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>255</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_15" id="1C35B43E-3FC5-4C74-5D1D-DF80EFFBDB0A">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>15</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_60" id="1CD4F920-BCE1-ED03-61BA-5E3CA0E5F639">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>60</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="NUMERIC_10_0_0" id="20768DE3-DA12-20BF-7E55-5D74373AD62A">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>0</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT019</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_100" id="35623D61-DDF8-6700-E27A-326AA9BE8325">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>100</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_120" id="516D01A0-EB75-2009-2833-E9A55E940352">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>120</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="NUMERIC_5_0_0" id="616B97B2-FAFF-4058-924E-8FD9898F43B1">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>0</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT019</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="NUMERIC_5_2_0" id="6F33BE19-B261-41F3-AEFA-8D41FD400869">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<dataTypeSize>0</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT019</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_150" id="91618AA4-3F5E-9204-658F-DA16D51F8893">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>150</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_25" id="A49D4E69-EB5E-5ECD-CD9F-79AE8DF52B43">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>25</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="NUMERIC_6_2_0" id="A7C83642-1F1F-10C8-56A0-567C445E8308">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<dataTypeSize>0</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT019</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="CHAR_0_0_1" id="B4AE2866-1C34-2148-D596-CE136D8F3913">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>1</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT025</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="NUMERIC_8_0_0" id="BF7813CF-2EFE-9259-3945-711BEC6EBE16">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>8</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>0</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT019</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_50" id="BFE33E53-3D84-B8A8-9572-A9C8BDC6189B">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>50</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="NUMERIC_11_8_0" id="C2906720-9D4C-9412-4668-B08DAE8B6D4E">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>11</dataTypePrecision>
+<dataTypeScale>8</dataTypeScale>
+<dataTypeSize>0</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT019</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_18" id="DF4B1E37-D308-F4D9-EA48-72FA4E633450">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>18</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="NUMERIC_10_8_0" id="EF1FAF3C-29A2-CEB6-A053-1FB6E8B458B1">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>8</dataTypeScale>
+<dataTypeSize>0</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT019</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="VARCHAR_0_0_20" id="F92D120F-AE40-4B29-EFA3-A45509444051">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>0</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>20</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT024</logicalDatatype>
+</Domain>
+<Domain class="oracle.dbtools.crest.model.design.Domain" name="NUMERIC_4_0_0" id="FD3D1CA5-2F3D-F9E5-5027-2FC91D4F4E51">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 19:00:50 UTC</createdTime>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<avTSortOrder>0</avTSortOrder>
+<dataTypePrecision>4</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<dataTypeSize>0</dataTypeSize>
+<fileName>luz_solidaria1_Domains</fileName>
+<logicalDatatype>LOGDT019</logicalDatatype>
+</Domain>
+</domains>
+</DomainFile>

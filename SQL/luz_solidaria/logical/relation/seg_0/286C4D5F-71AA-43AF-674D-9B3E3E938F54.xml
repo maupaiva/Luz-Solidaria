@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_PREVISAO_BAIRRO" directorySegmentName="seg_0" id="286C4D5F-71AA-43AF-674D-9B3E3E938F54">
+<createdBy>T-Gamer</createdBy>
+<createdTime>2026-11-15 18:57:01 UTC</createdTime>
+<generatorID>32E11071-80C1-97B3-D659-D48FA21FD643</generatorID>
+<ownerDesignName>luz_solidaria</ownerDesignName>
+<engineerTo>
+<item key="8FBFFD0D-E05E-7EA1-A710-3CCF7313D344" value="true"/>
+</engineerTo>
+<sourcePk>09AA9A2C-815A-CEEE-E4A3-C33809D593E5</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A7BCCDFE-52BD-E23C-B9BC-E1CD33498D46</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>5F582740-8ACE-A48C-0035-2C4F6B980451</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
