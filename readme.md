@@ -56,10 +56,17 @@ As interfaces foram prototipadas no **Figma** (versões Desktop e Mobile) com fo
 
 ### Protótipos das Telas
 
+🎨 **[Abrir projeto completo no Figma](https://www.figma.com/design/dZ2dqwKwwoM8Oq49UCRt1N/Global-Solution---Luz-Solid%C3%A1ria?t=Tbt5iKKko8kUfaef-1)**
+
 - **Mapa & Apoio (Tela Inicial):** visualização de pontos próximos, filtros de emergência e camada de risco integrada.  
-  *(Arquivo: `Tela Inicial.PNG` / `telas_GS.pdf`)*
+  
+<img width="956" height="598" alt="Tela Inicial" src="https://github.com/user-attachments/assets/1a6f0aeb-734b-4051-a828-39e9a3916242" />
+
+
 - **Mapa Preditivo de Risco de Apagão:** monitoramento em tempo real por bairro com legenda de criticidade.  
-  *(Arquivo: `Mapa Risco.PNG` / `telas_GS.pdf`)*
+  
+  <img width="781" height="396" alt="Mapa Risco" src="https://github.com/user-attachments/assets/5db14c1f-24b7-427d-8662-abd52e01ecfb" />
+
 
 ---
 
@@ -114,8 +121,8 @@ luz-solidaria-citizentech/
 ├── docs/
 │   ├── Global Solution (CitizenTech) - Luz Solidária.pdf
 │   ├── slides_GS.pdf
-│   ├── telas_GS.pdf
-│   └── Roteiro.txt
+│   └── telas_GS.pdf
+│   
 ├── assets/
 │   ├── Tela Inicial.PNG
 │   └── Mapa Risco.PNG
@@ -131,5 +138,5 @@ luz-solidaria-citizentech/
 ## 👨‍💻 Autor
 
 **Mauricio Paiva Barbosa**  
-Estudante de Análise e Desenvolvimento de Sistemas — **FIAP** (RM: 575638)  
+Estudante de Análise e Desenvolvimento de Sistemas — **FIAP**  
 [LinkedIn](https://www.linkedin.com/in/mauricio-paiva-/)
