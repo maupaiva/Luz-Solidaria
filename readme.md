@@ -7,9 +7,9 @@
 
 
 > **Conectando solidariedade e tecnologia onde a rede elétrica não chega.**  
-> Projeto desenvolvido para a **Global Solution (1º Semestre — Análise e Desenvolvimento de Sistemas | FIAP)** pela equipe **Elo Urbano**.
+> Projeto desenvolvido para a **Global Solution (1º Semestre — Análise e Desenvolvimento de Sistemas | FIAP)**.
 
-📺 **[Assista ao Pitch Oficial no YouTube](https://www.google.com/search?q=https%3A%2F%2Fyoutu.be%2FKV1pO_Yn_OI)**
+📺 **[Assista ao Pitch Oficial no YouTube](https://youtu.be/KV1pO_Yn_OI)**
 
 ---
 
@@ -106,7 +106,7 @@ Os diagramas completos (`Logical.pdf` e `Relational.pdf`) e o projeto fonte do D
 
 ---
 
-## 📂 Estrutura Sugerida do Repositório
+## 📂 Estrutura do Repositório
 
 ```text
 luz-solidaria-citizentech/
@@ -132,4 +132,4 @@ luz-solidaria-citizentech/
 
 **Mauricio Paiva Barbosa**  
 Estudante de Análise e Desenvolvimento de Sistemas — **FIAP** (RM: 575638)  
-[LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fmauricio-paiva-%2F)
+[LinkedIn](https://www.linkedin.com/in/mauricio-paiva-/)
